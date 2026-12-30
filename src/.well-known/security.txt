@@ -1,0 +1,4 @@
+# Sicherheitskontakt
+Contact: mailto:security@hwn.de
+Expires: 2029-01-02T23:59:59Z
+Preferred-Languages: de, en
